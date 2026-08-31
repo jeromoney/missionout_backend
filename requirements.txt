@@ -39,7 +39,7 @@ Jinja2==2.11.3
 libcst==0.3.17
 MarkupSafe==1.1.1
 mccabe==0.6.1
-msgpack==1.0.2
+msgpack==1.2.1
 mypy==0.812
 mypy-extensions==0.4.3
 oauth2client==4.1.3
